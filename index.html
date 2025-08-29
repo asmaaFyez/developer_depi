@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solve Problems.</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar navbar-expand-lg navbar-light bg-light">
+        <a class="navbar-brand" href="#">
+            <img src="your-logo.svg" alt="Logo" class="d-inline-block align-top mr-2">
+
+             <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+     </a>
+
+         <!-- عناصر الناف بار -->
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav mr-auto">
+      <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Developers</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">Leaderboard</a></li>
+      <li class="nav-item"><a class="nav-link" href="#">FAQ</a></li>
+    </ul>
+
+    <div class="form-inline my-2 my-lg-0">
+      <div class="input-group">
+        <input class="form-control" type="search" placeholder="Search for problems or developers" aria-label="Search">
+        <div class="input-group-append">
+          <span class="input-group-text"><i class="fas fa-search"></i></span>
+        </div>
+      </div>
+      <a href="#" class="btn btn-light ml-2"><i class="fas fa-bell"></i></a>
+      <a href="#" class="btn btn-light ml-2"><i class="fas fa-cog"></i></a>
+      <a href="#" class="fas fa-sign-out-alt ml-2"></a>
+      <a href="#" class="btn btn-light ml-2"><i class="fas fa-user-circle"></i></a>
+    </div>
+    </header>
+
+    <!-- developer section -->
+
+    <div class="developers-header">
+  <h2>Our Expert Developers</h2>
+  
+  <div class="search-filters">
+    <input type="text" placeholder="Search by name, skill, or technology..." />
+
+    <select>
+      <option>Filter by Skill</option>
+    </select>
+
+    <select>
+      <option>Filter by Rating</option>
+    </select>
+  </div>
+
+  <button class="become-btn">
+    <span class="icon">👤</span> Become a Developer
+  </button>
+</div>
+
+<!-- developer card section -->
+
+<div class="developers-container">
+
+     <!-- first row -->
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="sarah.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Sarah Chen</h3>
+        <p class="rating">⭐ 4.9 (120 reviews)</p>
+        <div class="skills">
+          <span>React</span><span>Node.js</span><span>TypeScript</span><span>AWS</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="david.jpg">
+      </div>
+      <div class="card-body">
+        <h3>David Lee</h3>
+        <p class="rating">⭐ 4.8 (98 reviews)</p>
+        <div class="skills">
+          <span>Vue</span><span>Laravel</span><span>MySQL</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="maria.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Maria Gomez</h3>
+        <p class="rating">⭐ 5.0 (134 reviews)</p>
+        <div class="skills">
+          <span>Flutter</span><span>Firebase</span><span>Dart</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="ahmed.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Ahmed Youssef</h3>
+        <p class="rating">⭐ 4.7 (87 reviews)</p>
+        <div class="skills">
+          <span>Python</span><span>Django</span><span>PostgreSQL</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+  <!-- second row -->
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="noor.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Noor Hassan</h3>
+        <p class="rating">⭐ 4.9 (112 reviews)</p>
+        <div class="skills">
+          <span>Angular</span><span>RxJS</span><span>SCSS</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="mohamed.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Mohamed Adel</h3>
+        <p class="rating">⭐ 4.6 (88 reviews)</p>
+        <div class="skills">
+          <span>PHP</span><span>CodeIgniter</span><span>HTML</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="emily.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Emily Rose</h3>
+        <p class="rating">⭐ 5.0 (143 reviews)</p>
+        <div class="skills">
+          <span>iOS</span><span>Swift</span><span>UI Kit</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="john.jpg">
+      </div>
+      <div class="card-body">
+        <h3>John Mark</h3>
+        <p class="rating">⭐ 4.5 (76 reviews)</p>
+        <div class="skills">
+          <span>C#</span><span>.NET</span><span>Azure</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- third row-->
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="nada.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Nada Ehab</h3>
+        <p class="rating">⭐ 4.9 (99 reviews)</p>
+        <div class="skills">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="rana.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Rana Zaki</h3>
+        <p class="rating">⭐ 4.8 (91 reviews)</p>
+        <div class="skills">
+          <span>Next.js</span><span>MongoDB</span><span>Tailwind</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="khaled.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Khaled Farag</h3>
+        <p class="rating">⭐ 4.4 (70 reviews)</p>
+        <div class="skills">
+          <span>Java</span><span>Spring</span><span>Hibernate</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="developer-card">
+      <div class="card-header">
+        <img src="background.jpg">
+        <img class="profile-img" src="yasmin.jpg">
+      </div>
+      <div class="card-body">
+        <h3>Yasmin Ali</h3>
+        <p class="rating">⭐ 5.0 (155 reviews)</p>
+        <div class="skills">
+          <span>UI/UX</span><span>Figma</span><span>Prototyping</span>
+        </div>
+        <div class="actions">
+          <button class="view">View Profile</button>
+          <button class="message">💬 Message</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+
+<!-- ====== Start Footer ====== -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Column 1 -->
+    <div class="footer-col">
+      <div class="footer-logo">🌐</div>
+      <p class="footer-desc">
+        Facilitating problem-solving and collaboration between users and developers.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h4>Product</h4>
+      <ul>
+        <li><a href="#">Features</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Integrations</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+
+
+<!-- Bootstrap JS (Required for Collapse) -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+</body>
+</html>
